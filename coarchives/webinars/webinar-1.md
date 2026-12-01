@@ -18,7 +18,7 @@ layout: page
 
 
 
-![English](/images/TKimg/English.png)
+![English](/images/webinars-2026/English.png)
 
 You are invited to the first webinar under the Caring for Knowledge project, focusing on the evolution of two community-led research guidelines.
 
